@@ -1,0 +1,40 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="ページ-1" id="Kovse-qbqw6d0wTN1kpy">
+    <mxGraphModel dx="1612" dy="684" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="-d73etnE7S-2mel3mKF5-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
+          <mxGeometry height="520" width="560" x="40" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="-d73etnE7S-2mel3mKF5-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;fontStyle=1" value="投稿編集" vertex="1">
+          <mxGeometry height="40" width="160" x="80" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="-d73etnE7S-2mel3mKF5-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="タイトル" vertex="1">
+          <mxGeometry height="40" width="120" x="80" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="-d73etnE7S-2mel3mKF5-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="カテゴリ" vertex="1">
+          <mxGeometry height="40" width="120" x="80" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="-d73etnE7S-2mel3mKF5-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="本文" vertex="1">
+          <mxGeometry height="40" width="120" x="80" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="-d73etnE7S-2mel3mKF5-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
+          <mxGeometry height="40" width="280" x="240" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="-d73etnE7S-2mel3mKF5-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="お知らせ／技術メモ／雑記" vertex="1">
+          <mxGeometry height="40" width="280" x="240" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="-d73etnE7S-2mel3mKF5-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
+          <mxGeometry height="120" width="280" x="240" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="-d73etnE7S-2mel3mKF5-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="キャンセル" vertex="1">
+          <mxGeometry height="40" width="160" x="280" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="-d73etnE7S-2mel3mKF5-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="更新" vertex="1">
+          <mxGeometry height="40" width="160" x="80" y="480" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
