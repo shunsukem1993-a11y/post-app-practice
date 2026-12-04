@@ -1,0 +1,141 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="ページ-1" id="7eDHDDBafzlaUAcWoaBa">
+    <mxGraphModel dx="1934" dy="821" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="1l8mdAwdewO0wj5lx_f0-11" edge="1" parent="1" source="1l8mdAwdewO0wj5lx_f0-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="1l8mdAwdewO0wj5lx_f0-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1l8mdAwdewO0wj5lx_f0-12" connectable="0" parent="1l8mdAwdewO0wj5lx_f0-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「アカウントを作成」を押す" vertex="1">
+          <mxGeometry relative="1" x="-0.1757" y="-5" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1l8mdAwdewO0wj5lx_f0-19" edge="1" parent="1" source="1l8mdAwdewO0wj5lx_f0-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="1l8mdAwdewO0wj5lx_f0-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1l8mdAwdewO0wj5lx_f0-20" connectable="0" parent="1l8mdAwdewO0wj5lx_f0-19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「ログイン」を押す" vertex="1">
+          <mxGeometry relative="1" x="0.4587" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1l8mdAwdewO0wj5lx_f0-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="ログイン画面" vertex="1">
+          <mxGeometry height="60" width="120" x="273" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="1l8mdAwdewO0wj5lx_f0-13" edge="1" parent="1" source="1l8mdAwdewO0wj5lx_f0-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="363.0961538461538" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1l8mdAwdewO0wj5lx_f0-14" connectable="0" parent="1l8mdAwdewO0wj5lx_f0-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「ログイン」を押す" vertex="1">
+          <mxGeometry relative="1" x="-0.49" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1l8mdAwdewO0wj5lx_f0-17" edge="1" parent="1" source="1l8mdAwdewO0wj5lx_f0-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="1l8mdAwdewO0wj5lx_f0-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1l8mdAwdewO0wj5lx_f0-18" connectable="0" parent="1l8mdAwdewO0wj5lx_f0-17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「登録」を押す" vertex="1">
+          <mxGeometry relative="1" x="-0.0654" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1l8mdAwdewO0wj5lx_f0-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="ユーザー登録画面" vertex="1">
+          <mxGeometry height="60" width="120" x="273" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="1l8mdAwdewO0wj5lx_f0-7" edge="1" parent="1" source="1l8mdAwdewO0wj5lx_f0-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="1l8mdAwdewO0wj5lx_f0-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1l8mdAwdewO0wj5lx_f0-8" connectable="0" parent="1l8mdAwdewO0wj5lx_f0-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「ログイン」を押す" vertex="1">
+          <mxGeometry relative="1" x="-0.2836" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1l8mdAwdewO0wj5lx_f0-21" edge="1" parent="1" source="1l8mdAwdewO0wj5lx_f0-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="1l8mdAwdewO0wj5lx_f0-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1l8mdAwdewO0wj5lx_f0-22" connectable="0" parent="1l8mdAwdewO0wj5lx_f0-21" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「タイムライン」を押す" vertex="1">
+          <mxGeometry relative="1" x="0.2372" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1l8mdAwdewO0wj5lx_f0-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="トップ画面" vertex="1">
+          <mxGeometry height="60" width="120" x="63" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="1l8mdAwdewO0wj5lx_f0-23" edge="1" parent="1" source="1l8mdAwdewO0wj5lx_f0-5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="1l8mdAwdewO0wj5lx_f0-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1l8mdAwdewO0wj5lx_f0-24" connectable="0" parent="1l8mdAwdewO0wj5lx_f0-23" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「ログアウト」を押す" vertex="1">
+          <mxGeometry relative="1" x="0.7144" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1l8mdAwdewO0wj5lx_f0-31" edge="1" parent="1" source="1l8mdAwdewO0wj5lx_f0-5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="1l8mdAwdewO0wj5lx_f0-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1l8mdAwdewO0wj5lx_f0-32" connectable="0" parent="1l8mdAwdewO0wj5lx_f0-31" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「編集」を押す" vertex="1">
+          <mxGeometry relative="1" x="0.1022" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1l8mdAwdewO0wj5lx_f0-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="投稿一覧画面" vertex="1">
+          <mxGeometry height="60" width="120" x="573" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="1l8mdAwdewO0wj5lx_f0-33" edge="1" parent="1" source="1l8mdAwdewO0wj5lx_f0-6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="1l8mdAwdewO0wj5lx_f0-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1l8mdAwdewO0wj5lx_f0-34" connectable="0" parent="1l8mdAwdewO0wj5lx_f0-33" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「更新」を押す" vertex="1">
+          <mxGeometry relative="1" x="0.2976" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1l8mdAwdewO0wj5lx_f0-35" edge="1" parent="1" source="1l8mdAwdewO0wj5lx_f0-6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="1l8mdAwdewO0wj5lx_f0-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1l8mdAwdewO0wj5lx_f0-36" connectable="0" parent="1l8mdAwdewO0wj5lx_f0-35" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「キャンセル」を押す" vertex="1">
+          <mxGeometry relative="1" x="-0.0972" as="geometry">
+            <mxPoint x="30" y="26" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1l8mdAwdewO0wj5lx_f0-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="投稿編集画面" vertex="1">
+          <mxGeometry height="60" width="120" x="573" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="1l8mdAwdewO0wj5lx_f0-9" edge="1" parent="1" source="1l8mdAwdewO0wj5lx_f0-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;innerLoopWaypoints=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="1l8mdAwdewO0wj5lx_f0-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="93" y="670" />
+              <mxPoint x="153" y="670" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1l8mdAwdewO0wj5lx_f0-10" connectable="0" parent="1l8mdAwdewO0wj5lx_f0-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「ログアウト」を押す" vertex="1">
+          <mxGeometry relative="1" x="-0.0241" y="5" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1l8mdAwdewO0wj5lx_f0-15" edge="1" parent="1" source="1l8mdAwdewO0wj5lx_f0-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.667;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="1l8mdAwdewO0wj5lx_f0-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1l8mdAwdewO0wj5lx_f0-16" connectable="0" parent="1l8mdAwdewO0wj5lx_f0-15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「アカウントを作成」を押す" vertex="1">
+          <mxGeometry relative="1" x="0.0276" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1l8mdAwdewO0wj5lx_f0-29" edge="1" parent="1" source="1l8mdAwdewO0wj5lx_f0-5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;innerLoopWaypoints=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=1;entryY=0.833;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="1l8mdAwdewO0wj5lx_f0-5">
+          <mxGeometry relative="1" x="-0.0057" as="geometry">
+            <Array as="points">
+              <mxPoint x="763" y="575" />
+              <mxPoint x="763" y="610" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1l8mdAwdewO0wj5lx_f0-30" connectable="0" parent="1l8mdAwdewO0wj5lx_f0-29" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「削除」を押す" vertex="1">
+          <mxGeometry relative="1" x="-0.0587" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
